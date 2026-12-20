@@ -1,0 +1,4 @@
+contract_type,customers,churn_rate
+Month-to-month,677,0.366
+One year,327,0.138
+Two year,196,0.117
